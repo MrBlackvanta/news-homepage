@@ -14,10 +14,10 @@ export default function NewArticles() {
       </h2>
 
       <ul className="mt-8.5 divide-y divide-dark-grayish-blue">
-        {newArticles.map(({ title, excerpt }) => (
+        {newArticles.map(({ title, excerpt, href }) => (
           <li key={title} className="pt-8 pb-7.25 first:pt-0 last:pb-0">
             <h3 className="text-title font-extrabold text-off-white">
-              <a className="v-link-orange" href="#">
+              <a className="v-link-orange" href={href}>
                 {title}
               </a>
             </h3>

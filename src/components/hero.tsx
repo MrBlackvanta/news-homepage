@@ -1,5 +1,6 @@
 import heroDesktop from "@/assets/image-web-3-desktop.webp";
 import heroMobile from "@/assets/image-web-3-mobile.webp";
+import { featuredArticleHref } from "@/lib/content";
 
 export default function Hero() {
   return (
@@ -33,7 +34,7 @@ export default function Hero() {
             power of the platforms back into the hands of the people. But is it
             really fulfilling its promise?
           </p>
-          <a className="v-btn mt-6 sm:mt-7.25" href="#">
+          <a className="mt-6 v-btn sm:mt-7.25" href={featuredArticleHref}>
             Read more
             <span className="sr-only"> about the future of Web 3.0</span>
           </a>

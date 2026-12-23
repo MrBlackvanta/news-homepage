@@ -7,7 +7,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "check": "vp check",
+    "lint": "vp lint",
+    "format": "vp fmt"
   },
   "dependencies": {
     "next": "16.2.4",
@@ -16,15 +18,13 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
-    "eslint": "^9",
-    "eslint-config-next": "16.2.4",
-    "prettier": "^3.8.3",
-    "prettier-plugin-tailwindcss": "0.0.0-insiders.f7d2598",
+    "eslint-plugin-better-tailwindcss": "4.9.1",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vite-plus": "catalog:"
   }
 }

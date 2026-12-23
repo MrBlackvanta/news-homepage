@@ -8,10 +8,9 @@ export default function TopArticles() {
       </h2>
 
       <ul className="grid gap-8 lg:grid-cols-3 lg:gap-7.5">
-        {topArticles.map(({ rank, title, excerpt, image }) => (
+        {topArticles.map(({ rank, title, excerpt, href, image }) => (
           <li key={rank} className="flex gap-6">
             <div className="w-25 shrink-0">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={image.src}
                 width={image.width}
@@ -19,7 +18,7 @@ export default function TopArticles() {
                 alt=""
                 loading="lazy"
                 decoding="async"
-                className="h-full w-full object-cover"
+                className="size-full object-cover"
               />
             </div>
 
@@ -28,7 +27,7 @@ export default function TopArticles() {
                 {rank}
               </p>
               <h3 className="mt-3 text-subtitle font-extrabold">
-                <a className="v-link-red" href="#">
+                <a className="v-link-red" href={href}>
                   {title}
                 </a>
               </h3>

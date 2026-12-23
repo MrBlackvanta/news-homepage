@@ -1,7 +1,7 @@
 export default function Footer() {
   return (
-    <footer className="px-4 pt-8 pb-0.5">
-      <p className="text-center text-sm">
+    <footer>
+      <p className="absolute inset-x-0 bottom-0.5 text-center text-sm">
         Coded by{" "}
         <a
           className="v-footer-link"
