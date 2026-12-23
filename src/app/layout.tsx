@@ -1,8 +1,8 @@
+import { siteName, siteUrl } from "@/app/site";
 import Footer from "@/components/layout/footer";
 import SiteHeader from "@/components/layout/site-header";
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
-import { siteUrl } from "@/app/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -12,9 +12,17 @@ const inter = Inter({
   display: "swap",
 });
 
-const title = "W. — News homepage";
+const title = `${siteName} | News and top stories`;
 const description =
-  "A news website homepage with a featured Web 3.0 story, a New sidebar and a ranked top-articles list.";
+  "The lead story, the newest headlines and three top reads on one page, from Web 3.0 to retro PCs and gaming.";
+
+const shareImage = {
+  url: "/opengraph-image.jpg",
+  width: 1200,
+  height: 630,
+  alt: "The W. news homepage leading with The Bright Future of Web 3.0, beside the name W. on a very dark blue ground.",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
@@ -24,14 +32,16 @@ export const metadata: Metadata = {
     title,
     description,
     url: "/",
-    siteName: title,
+    siteName,
     locale: "en_US",
     type: "website",
+    images: [shareImage],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title,
     description,
+    images: [shareImage],
   },
 };
 
@@ -48,7 +58,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} antialiased`}>
-      <body className="flex min-h-dvh flex-col">
+      <body className="relative flex min-h-dvh flex-col">
         <SiteHeader />
         {children}
         <Footer />
